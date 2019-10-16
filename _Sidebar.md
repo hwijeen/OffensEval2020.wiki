@@ -1,5 +1,6 @@
 
 ***
+(This is temporary)
 ### 진행 방향
 - [참고 자료 list](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C-list)
 - [일정](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/%EC%9D%BC%EC%A0%95)
