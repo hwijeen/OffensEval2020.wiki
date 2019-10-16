@@ -2,7 +2,7 @@
 ***
 (This is temporary)
 ### Administrative
-- [Links](https://github.com/hwijeen/OffensEval2020/wiki/Links)
+- [Useful Links](https://github.com/hwijeen/OffensEval2020/wiki/Links)
 - [일정](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/%EC%9D%BC%EC%A0%95)
 
 ### Point1
