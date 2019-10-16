@@ -6,8 +6,9 @@
 
 ### SemEval 2019
 
-* [NULI at SemEval-2019 Task 6: Transfer Learning for Offensive Language Detection using Bidirectional Transformers](https://www.aclweb.org/anthology/S19-2011.pdf)
-    * Winner of subtask 1 
+* Subtask 1 : [NULI at SemEval-2019 Task 6: Transfer Learning for Offensive Language Detection using Bidirectional Transformers](https://www.aclweb.org/anthology/S19-2011.pdf)
+* Subtask 2 : TBU
+* Subtask 3 : TBU
 
 ### Student papers
 * [Bidirectional Recurrent Models for Offensive Tweet Classification](https://arxiv.org/pdf/1903.08808.pdf)
