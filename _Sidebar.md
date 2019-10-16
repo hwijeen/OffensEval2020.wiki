@@ -3,7 +3,7 @@
 ### Administrative
 - [Useful Links](https://github.com/hwijeen/OffensEval2020/wiki/Links)
 - [Related Work](https://github.com/hwijeen/OffensEval2020/wiki/Related-Work)
-- [일정 참고용](https://github.com/sogang-nlp-paper/WNGT-2019-DGT-NLG-Track/wiki/%EC%9D%BC%EC%A0%95)
+- [Calendar](https://calendar.google.com/calendar/b/1?cid=OWc5cG5kbnJvZXI3cXNsZ3VkdWtjbjBrc2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ### Point1
 - [Item1]()
