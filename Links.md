@@ -1,0 +1,2 @@
+* [Kaggle - Toxic Comment Classification Challenge](https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge)
+    * deals with similar problem, might be useful to take a look at models in leaderboard
