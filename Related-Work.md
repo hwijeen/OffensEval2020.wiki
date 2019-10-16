@@ -1,0 +1,17 @@
+## Dataset
+
+[Predicting the Type and Target of Offensive Posts in Social Media (Zampieri et al., 2019)](https://www.aclweb.org/anthology/N19-1144/)
+
+## Previous work
+
+### SemEval 2019
+
+* [**NULI at SemEval-2019 Task 6: Transfer Learning for Offensive Language Detection using Bidirectional Transformers**](https://www.aclweb.org/anthology/S19-2011.pdf)
+
+### Student papers
+* [Bidirectional Recurrent Models for Offensive Tweet Classification](https://arxiv.org/pdf/1903.08808.pdf)
+* [Combination of multiple Deep Learning architectures for Offensive Language Detection in Tweets](https://arxiv.org/abs/1903.08734)
+* [Offensive Language Analysis using Deep Learning Architecture](https://arxiv.org/abs/1903.05280)
+* [Absit invidia verbo: Comparing Deep Learning methods for offensive language](https://arxiv.org/abs/1903.05929)
+* [An Exploration of State-of-the-art Methods for Offensive Language Detection](https://arxiv.org/abs/1903.07445)
+* [Towards NLP with Deep Learning: Convolutional Neural Networks and Recurrent Neural Networks for Offensive Language Identification in Social Media](https://arxiv.org/abs/1903.00665v2)
