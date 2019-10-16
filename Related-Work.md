@@ -5,7 +5,9 @@
 ## Previous work
 
 ### SemEval 2019
-
+* Report: [SemEval-2019 Task 6:
+Identifying and Categorizing Offensive Language in Social Media
+(OffensEval)](https://www.aclweb.org/anthology/S19-2010.pdf)
 * Subtask 1 : [NULI at SemEval-2019 Task 6: Transfer Learning for Offensive Language Detection using Bidirectional Transformers](https://www.aclweb.org/anthology/S19-2011.pdf)
 * Subtask 2 : TBU
 * Subtask 3 : TBU
