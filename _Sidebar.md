@@ -1,7 +1,7 @@
 
 ***
 ### Administrative
-- [Useful Links](https://github.com/hwijeen/OffensEval2020/wiki/Links)
+- [Resources](https://github.com/hwijeen/OffensEval2020/wiki/Resources)
 - [Related Work](https://github.com/hwijeen/OffensEval2020/wiki/Related-Work)
 - [Calendar](https://calendar.google.com/calendar/b/1?cid=OWc5cG5kbnJvZXI3cXNsZ3VkdWtjbjBrc2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
