@@ -14,6 +14,8 @@
         * offensive -> profanity / insult / abuse
 * [Kaggle - Toxic Comment Classification Challenge](https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge)
     * toxic / severe toxic / obscene / threat / insult / identity hate
+* [Kaggle - Quora Insincere Questions Classification](https://www.kaggle.com/c/quora-insincere-questions-classification)
+
 ## External datasets
 * Hate Speech Tweets ([Davidson et al., 2017](https://arxiv.org/pdf/1703.04009.pdf))
 * Toxicity labels ([Thain et al., 2017](https://figshare.com/articles/Wikipedia_Talk_Labels_Toxicity/4563973))
