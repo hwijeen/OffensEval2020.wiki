@@ -4,6 +4,7 @@
     * 15k Facebook posts & comments
     * English, Hindi
     * Non-aggressive / covertly aggressive / overtly aggressive
+* [ALW3: 3rd Workshop on Abusive Language Online](https://sites.google.com/view/alw3/resources?authuser=0)
 * Bullying detection
 * Hate speech identification
     * [Davidson et al., 2017](https://arxiv.org/pdf/1703.04009.pdf)
