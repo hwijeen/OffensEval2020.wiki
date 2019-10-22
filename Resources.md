@@ -6,6 +6,9 @@
     * Non-aggressive / covertly aggressive / overtly aggressive
 * Bullying detection
 * Hate speech identification
+    * [Davidson et al., 2017](https://arxiv.org/pdf/1703.04009.pdf)
+        * 24k English tweets
+        * non-offensive / hate speech / profanity
 * Offensive language
     * [GermEval shared task](https://2019.konvens.org/germeval)
         * offensive language identification in German tweets
