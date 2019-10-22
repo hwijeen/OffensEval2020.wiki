@@ -15,6 +15,8 @@
         * 8.5k tweets
         * offensive / non-offensive
         * offensive -> profanity / insult / abuse
+    * [HASOC 2019](https://hasoc2019.github.io/index.html)
+    * [HatEval 2019](https://competitions.codalab.org/competitions/19935)
 * [Kaggle - Toxic Comment Classification Challenge](https://www.kaggle.com/c/jigsaw-toxic-comment-classification-challenge)
     * toxic / severe toxic / obscene / threat / insult / identity hate
 * [Kaggle - Quora Insincere Questions Classification](https://www.kaggle.com/c/quora-insincere-questions-classification)
