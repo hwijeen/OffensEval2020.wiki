@@ -5,7 +5,7 @@
 - [Calendar](https://calendar.google.com/calendar/b/1?cid=OWc5cG5kbnJvZXI3cXNsZ3VkdWtjbjBrc2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ### Meetings
-- [Oct](https://github.com/hwijeen/OffensEval2020/wiki/Oct)
+- [October](https://github.com/hwijeen/OffensEval2020/wiki/October)
 
 ### Related work
 - [(Author)Title](link)
