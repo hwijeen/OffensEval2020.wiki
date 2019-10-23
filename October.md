@@ -26,8 +26,6 @@
 - Present our roadmap
 - Tips regarding three main concerns
 
-
-
 # 10-23
 ## 1. Related Work
 * [A Unified Deep Learning Architecture for Abuse Detection](https://arxiv.org/abs/1802.00385)
@@ -41,3 +39,5 @@
 ## Etc
 * external sources (data / library / preprocessing tips)
 * look up papers on microaggression
+    * *Finding Microaggressions in the Wild: A Case for Locating Elusive Phenomena in Social Media Posts (EMNLP 2019)*
+* prev baseline error analysis
