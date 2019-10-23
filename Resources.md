@@ -1,3 +1,7 @@
+## Official links
+[Google sites](https://sites.google.com/site/offensevalsharedtask/)  
+[Coda Lab]()
+
 ## Related tasks
 * [TRAC shared task - Aggression Identification](https://sites.google.com/view/trac1/shared-task)
     * [Kumar et al., 2018](https://pdfs.semanticscholar.org/a7a6/042e2561f71f8fd46111454940950f3e1028.pdf)
