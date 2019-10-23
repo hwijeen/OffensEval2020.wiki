@@ -9,7 +9,7 @@
 - [10-22](https://github.com/hwijeen/OffensEval2020/wiki/10-22)
 
 ### Related work
-- [[Author]Title](link)
+- [(Author)Title](link)
 
 ### Experiments
 * [Google sheets](https://docs.google.com/spreadsheets/d/1fY_ihIPeVw2QMVkqhzBsdboiGatgYwrmAbXU8i9Iizs/edit#gid=0)
