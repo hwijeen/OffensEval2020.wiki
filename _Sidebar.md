@@ -6,8 +6,7 @@
 - [Calendar](https://calendar.google.com/calendar/b/1?cid=OWc5cG5kbnJvZXI3cXNsZ3VkdWtjbjBrc2dAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
 
 ### Meetings
-- [10-22](https://github.com/hwijeen/OffensEval2020/wiki/10-22)
-- [10-23](https://github.com/hwijeen/OffensEval2020/wiki/10-23)
+- [Oct](https://github.com/hwijeen/OffensEval2020/wiki/Oct)
 
 ### Related work
 - [(Author)Title](link)
