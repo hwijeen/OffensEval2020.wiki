@@ -40,3 +40,4 @@
 
 ## Etc
 * external sources (data / library / preprocessing tips)
+* look up papers on microaggression
