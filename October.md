@@ -28,6 +28,7 @@
 
 # 10-23
 ## 1. Related Work
+Summarize papers **briefly** by their _goal, method, contributions, limitations_
 * [A Unified Deep Learning Architecture for Abuse Detection](https://arxiv.org/abs/1802.00385)
 * [Mean Birds: Detecting Aggression and Bullying on Twitter](https://arxiv.org/abs/1702.06877)
 
@@ -41,3 +42,6 @@
 * look up papers on microaggression
     * *Finding Microaggressions in the Wild: A Case for Locating Elusive Phenomena in Social Media Posts (EMNLP 2019)*
 * prev baseline error analysis
+    * mentioned in paper
+    * not mentioned but discovered from actual implementation
+    * valuable resource for brainstorming new ideas!
