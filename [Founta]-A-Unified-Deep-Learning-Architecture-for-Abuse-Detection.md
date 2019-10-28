@@ -4,7 +4,7 @@
 
 ## Method
 
-- The model has two parts: text processing model and **metadata processing model**. The model for text processing in Embedding - GRU network. Metadata network starts with batch normalization followed by multiple FC layers. Final representation is concatenated to make a final prediction with softmax layer.
+- Text processing model(RNN) and **metadata processing model**(batch norm + MLP). Final representations are concatenated to make a final prediction with softmax layer.
 
 - **Train two networks alternatively**. Only one network is updated at a time with a given input. Alternative apporoaches include transfer learning and transfer learning with fine tuning. 
 
@@ -16,7 +16,7 @@
 
 ## Limitation
 
-Among different types of metadata, tweet based one would be the only one available in our task. This includes number of hasgtags, mentions, upper case words, URLs, etc.
+* Among different types of metadata, tweet based one would be the only one available in our task. This includes number of hasgtags, mentions, upper case words, URLs, etc.
 
 ## Comment
 
@@ -25,6 +25,7 @@ Among different types of metadata, tweet based one would be the only one availab
 * How is this task different from classical spam filtering?
 
 * A version of [Glove](https://nlp.stanford.edu/projects/glove/) is trained on twitter data.
+
 
 
 
