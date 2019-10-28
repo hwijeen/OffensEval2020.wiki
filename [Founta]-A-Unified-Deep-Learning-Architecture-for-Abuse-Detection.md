@@ -4,15 +4,15 @@
 
 ## Method
 
-- The model has two parts: text processing model and **metadata processing model**. The model for text processing in Embedding - GRU network. Metadata network starts with batch normalization followd by multiple FC layers. Final representation is concatenated to make a final prediction with softmax layer.
+- The model has two parts: text processing model and **metadata processing model**. The model for text processing in Embedding - GRU network. Metadata network starts with batch normalization followed by multiple FC layers. Final representation is concatenated to make a final prediction with softmax layer.
 
-- **Train two networks alternatively**. Only one network is updated at a time with a given input. Alternative apporaches include transfer learning and transfer learning with fine tuning. 
+- **Train two networks alternatively**. Only one network is updated at a time with a given input. Alternative apporoaches include transfer learning and transfer learning with fine tuning. 
 
 ## Contribution
 
-- Combining all available metatata for detecting abusive behavior
-- Training technique that focuses separately on ech input by alternating training between them.
-- Adatation to different domains without further tuning(cyberbullying, offensive, hate, scarcasm).
+- Combining all available metadata for detecting abusive behavior
+- Training technique that focuses separately on each input by alternating training between them.
+- Adaptation to different domains without further tuning(cyberbullying, offensive, hate, sarcasm).
 
 ## Limitation
 
