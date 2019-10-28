@@ -1,5 +1,5 @@
 [A Unified Deep Learning Architecture for Abuse Detection, 2018](https://arxiv.org/pdf/1802.00385.pdf#page=10&zoom=100,0,532)
-# Goal
+## Goal
 - Detect an abusive language using text and meta data.
 
 ## Method
