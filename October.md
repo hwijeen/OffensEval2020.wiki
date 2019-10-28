@@ -33,7 +33,7 @@ Summarize papers **briefly** by their _goal, method, contributions, limitations_
 * [Mean Birds: Detecting Aggression and Bullying on Twitter](https://arxiv.org/abs/1702.06877)
 
 ## 2. Baseline
-* [OffensEval 2019 baseline papers](https://github.com/hwijeen/OffensEval2020/wiki/Related-Work#semeval-2019)
+* [OffensEval 2019 baseline papers](https://github.com/hwijeen/OffensEval2020/wiki/Resources#previous-work)
     * Check if code is available
 * [huggingface/transformers](https://github.com/huggingface/transformers)
 
