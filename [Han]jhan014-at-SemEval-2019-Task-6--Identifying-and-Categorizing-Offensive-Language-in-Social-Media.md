@@ -1,4 +1,4 @@
-[jhan014 at SemEval-2019 Task 6: Identifying and Categorizing Offensive Language in Social Media](https://www.aclweb.org/anthology/S19-2116.pdf)
+[jhan014 at SemEval-2019 Task 6: Identifying and Categorizing Offensive Language in Social Media, 2019](https://www.aclweb.org/anthology/S19-2116.pdf)
 
 ## Goal
 - 
