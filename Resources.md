@@ -61,6 +61,8 @@ enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904
 * Hate Speech Tweets ([Davidson et al., 2017](https://arxiv.org/pdf/1703.04009.pdf))
 * Toxicity labels ([Thain et al., 2017](https://figshare.com/articles/Wikipedia_Talk_Labels_Toxicity/4563973))
 * TRAC ([Kumar et al., 2018](https://pdfs.semanticscholar.org/a7a6/042e2561f71f8fd46111454940950f3e1028.pdf))
+* Offensive dataset([Waseem et al., 2016](https://www.aclweb.org/anthology/N16-2013.pdf))
+* Cyberbullying dataset([Chatzakou et al., 2017](https://seclab.bu.edu/people/gianluca/papers/bullying-WEBSCI2017.pdf))
 
 ## Sentiment lexicons / sentiment analysis model
 * [SocialSent: Domain-Specific Sentiment Lexicons for Computational Social Science](https://nlp.stanford.edu/projects/socialsent/)
