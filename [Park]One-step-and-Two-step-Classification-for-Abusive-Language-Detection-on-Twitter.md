@@ -1,4 +1,4 @@
-[One-step and Two-step Classification for Abusive Language Detection on Twitter](https:/arxiv.org/pdf/1706.01206.pdf)
+[One-step and Two-step Classification for Abusive Language Detection on Twitter, 2017](https://arxiv.org/abs/1706.01206)
 
 ## Goal
 - Compare 1 step multi-class classification and 2 step apporach(abusive and then type) in abusive language detection
