@@ -1,1 +1,2 @@
-- [ ] hi my name is heiheen
+* hi my name is heiheen
+* strike
