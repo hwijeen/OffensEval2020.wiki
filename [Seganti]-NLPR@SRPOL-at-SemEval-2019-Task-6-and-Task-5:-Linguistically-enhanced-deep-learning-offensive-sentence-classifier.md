@@ -1,8 +1,5 @@
 [NLPR@SRPOL at SemEval-2019 Task 6 and Task 5: Linguistically enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904.05152.pdf)
 
-## Goal
-- 
-
 ## Method
 - Features include 1) number of blacklisted words in sentence, 2) number of special characters / uppercase(like Founta), 3) a character language model trained on offensive and not offensive words.
 - Ensemble of various models like Transformer with ELMO, random forest, ...
