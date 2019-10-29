@@ -43,6 +43,9 @@
 * TRAC ([Kumar et al., 2018](https://pdfs.semanticscholar.org/a7a6/042e2561f71f8fd46111454940950f3e1028.pdf))
 * Offensive dataset([Waseem et al., 2016](https://www.aclweb.org/anthology/N16-2013.pdf))
 * Cyberbullying dataset([Chatzakou et al., 2017](https://seclab.bu.edu/people/gianluca/papers/bullying-WEBSCI2017.pdf))
+* Insulting internet comments([Impermium, 2012](https://www.kaggle.com/c/detecting-insults-in-social-commentary/data))
+* Vulgar tweets([Expressively vulgar: The socio-dynamics of vulgarity and its effects on sentiment analysis in social media](https://www.aclweb.org/anthology/C18-1248/))
+* Attacking, aggressive, toxic and neutral comments from Wikipedia Talk Pages([Ex Machina: Personal Attacks Seen at Scale](https://arxiv.org/pdf/1610.08914.pdf))
 
 ## Sentiment lexicons / sentiment analysis model
 * [SocialSent: Domain-Specific Sentiment Lexicons for Computational Social Science](https://nlp.stanford.edu/projects/socialsent/)
