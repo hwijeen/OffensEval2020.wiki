@@ -4,7 +4,7 @@
 * Report: ~~[SemEval-2019 Task 6:
 Identifying and Categorizing Offensive Language in Social Media
 (OffensEval)](https://www.aclweb.org/anthology/S19-2010.pdf)~~
-* Subtask 1 : _1st place_ - [NULI at SemEval-2019 Task 6: Transfer Learning for Offensive Language Detection using Bidirectional Transformers](https://www.aclweb.org/anthology/S19-2011.pdf)
+* Subtask 1 : _1st place_ - ~~[NULI at SemEval-2019 Task 6: Transfer Learning for Offensive Language Detection using Bidirectional Transformers](https://www.aclweb.org/anthology/S19-2011.pdf)~~
 * Subtask 2 : _1st place_ - ~~[jhan014 at SemEval-2019 Task 6: Identifying and Categorizing Offensive
 Language in Social Media](https://www.aclweb.org/anthology/S19-2116.pdf)~~
 * Subtask 3 : _2nd place_ - ~~[NLPR@SRPOL at SemEval-2019 Task 6 and Task 5: Linguistically
@@ -21,3 +21,5 @@ enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904
 ## Unorganized
 * ~~[[Park]One-step and Two-step Classification for Abusive Language Detection on Twitter](https://arxiv.org/abs/1706.01206)~~
 * [[Waseem] Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter](https://www.aclweb.org/anthology/N16-2013.pdf)
+* [[Schmidt] A Survey on Hate Speech Detection using Natural Language Processing](https://www.aclweb.org/anthology/W17-1101.pdf)
+* [[Davidson] Automated Hate Speech Detection and the Problem of Offensive Language](https://arxiv.org/pdf/1703.04009.pdf)
