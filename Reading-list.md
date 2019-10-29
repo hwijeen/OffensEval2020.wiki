@@ -1,12 +1,14 @@
+~~Striked ones~~ are summarized in the separate markdown files shown on the right bar.
+
 ## SemEval 2019
-* Report: [SemEval-2019 Task 6:
+* Report: ~~[SemEval-2019 Task 6:
 Identifying and Categorizing Offensive Language in Social Media
-(OffensEval)](https://www.aclweb.org/anthology/S19-2010.pdf)
+(OffensEval)](https://www.aclweb.org/anthology/S19-2010.pdf)~~
 * Subtask 1 : _1st place_ - [NULI at SemEval-2019 Task 6: Transfer Learning for Offensive Language Detection using Bidirectional Transformers](https://www.aclweb.org/anthology/S19-2011.pdf)
-* Subtask 2 : _1st place_ - [jhan014 at SemEval-2019 Task 6: Identifying and Categorizing Offensive
-Language in Social Media](https://www.aclweb.org/anthology/S19-2116.pdf)
-* Subtask 3 : _2nd place_ - [NLPR@SRPOL at SemEval-2019 Task 6 and Task 5: Linguistically
-enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904.05152.pdf)
+* Subtask 2 : _1st place_ - ~~[jhan014 at SemEval-2019 Task 6: Identifying and Categorizing Offensive
+Language in Social Media](https://www.aclweb.org/anthology/S19-2116.pdf)~~
+* Subtask 3 : _2nd place_ - ~~[NLPR@SRPOL at SemEval-2019 Task 6 and Task 5: Linguistically
+enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904.05152.pdf)~~
 
 ## Student papers
 * [Bidirectional Recurrent Models for Offensive Tweet Classification](https://arxiv.org/pdf/1903.08808.pdf)
