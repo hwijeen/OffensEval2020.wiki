@@ -14,7 +14,9 @@
 
 ## Contribution
 * Used *pretrained models* effectively and their *preprocessing schemes* are worth trying
-* analyzed their weakness on subtask B and C by the following reasons : 1) skewed distribution of classes 2) small # of training instances
+* analyzed their weakness on subtask B and C by the following reasons
+    1. skewed distribution of classes
+    2. small # of training instances
 
 ## Limitation
 * For subtask B, linear models outperformed BERT.
