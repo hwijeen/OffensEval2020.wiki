@@ -20,7 +20,7 @@
 
 ## Limitation
 * For subtask B, linear models outperformed BERT.
-* Hyperparameters, training details were not  reported in detail.
+* Hyperparameters, training details were not reported in detail.
 
 ## Comments
 * Code not available, but the model is simply finetuned from the original BERT model. (could be used as our baseline)
