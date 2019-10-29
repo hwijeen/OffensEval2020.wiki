@@ -19,4 +19,5 @@ enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904
 * [Towards NLP with Deep Learning: Convolutional Neural Networks and Recurrent Neural Networks for Offensive Language Identification in Social Media](https://arxiv.org/abs/1903.00665v2)
 
 ## Unorganized
-* [(Waseem) Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter](https://www.aclweb.org/anthology/N16-2013.pdf)
+* [[Park]One-step and Two-step Classification for Abusive Language Detection on Twitter(https://arxiv.org/abs/1706.01206)]
+* [[Waseem] Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter](https://www.aclweb.org/anthology/N16-2013.pdf)
