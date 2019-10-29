@@ -8,6 +8,7 @@
 - [October](https://github.com/hwijeen/OffensEval2020/wiki/October)
 
 ### Related work
+- [📚Reading list](https://github.com/hwijeen/OffensEval2020/wiki/Reading-list)
 - [(Author)Title](link)
 
 ### Experiments
