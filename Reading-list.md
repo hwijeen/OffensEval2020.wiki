@@ -27,3 +27,7 @@ enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904
 Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
 * [[Wang] That’s So Annoying!!!: A Lexical and Frame-Semantic Embedding Based Data Augmentation Approach to Automatic Categorization of Annoying Behaviors using #petpeeve Tweets](https://www.aclweb.org/anthology/D15-1306.pdf)
 * [[Michel] MTNT: A Testbed for Machine Translation of Noisy Text](https://www.aclweb.org/anthology/D18-1050.pdf)
+* [[Qian] A Benchmark Dataset for Learning to Intervene in Online Hate Speech](https://arxiv.org/pdf/1909.04251.pdf)
+* [[Qian] Learning to Decipher Hate Symbols](https://arxiv.org/pdf/1904.02418.pdf)
+* [[Qian] Hierarchical CVAE for Fine-Grained Hate Speech Classification](https://arxiv.org/pdf/1804.04257.pdf)
+* [[ElSherief] Hate Lingo: A Target-based Linguistic Analysis of Hate Speech in Social Media](https://arxiv.org/pdf/1804.04257.pdf)
