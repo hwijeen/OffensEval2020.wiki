@@ -25,3 +25,4 @@ enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904
 * [[Davidson] Automated Hate Speech Detection and the Problem of Offensive Language](https://arxiv.org/pdf/1703.04009.pdf)
 * [[Einstein] Mind Your POV: Convergence of Articles and Editors
 Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
+* [[Wang] That’s So Annoying!!!: A Lexical and Frame-Semantic Embedding Based Data Augmentation Approach to Automatic Categorization of Annoying Behaviors using #petpeeve Tweets](https://www.aclweb.org/anthology/D15-1306.pdf)
