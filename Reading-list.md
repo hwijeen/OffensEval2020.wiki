@@ -23,3 +23,5 @@ enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904
 * [[Waseem] Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter](https://www.aclweb.org/anthology/N16-2013.pdf)
 * [[Schmidt] A Survey on Hate Speech Detection using Natural Language Processing](https://www.aclweb.org/anthology/W17-1101.pdf)
 * [[Davidson] Automated Hate Speech Detection and the Problem of Offensive Language](https://arxiv.org/pdf/1703.04009.pdf)
+* [[Einstein] Mind Your POV: Convergence of Articles and Editors
+Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
