@@ -49,7 +49,7 @@ Summarize papers **briefly** by their _goal, method, contributions, limitations_
 # 10-30
 
 * Random forest - captures `OTHER` case well
-* Subtask B, C - Random forest + deep learning features + *idea using domain knowledge / external resources*
+* Subtask B, C - Random forest + deep learning features + *idea using domain knowledge / external resources* might boost performance!
 * learn BERT interface!
     * BERT tokenizer :( (<-> ELMo, but our prob is sentence classification, so let's just use BERT!)
     * BERT is pretrained w/ google book corpus. discrepency w/ our data. Is there BERT / XLnet trained w/ noisy data?
