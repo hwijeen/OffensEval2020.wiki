@@ -1,5 +1,5 @@
 ## To deal with limited and unbalanced data
-### Data augmentation
+### Data augmentation(with noisy data)
 - Text generation with powerful language models like GPT-2?
 - Backtranslation
 - with VAE as in [Yoo., 2018](https://arxiv.org/pdf/1809.02305.pdf)
