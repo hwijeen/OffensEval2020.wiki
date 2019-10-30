@@ -59,7 +59,7 @@ Summarize papers **briefly** by their _goal, method, contributions, limitations_
     * gather all possible methods and their effect on performance
     * why would this be effective? 
 * Additional lexicon / resources
-    * What would they capture that's not captured by BERT?
+    * Which features would they capture that's been ignored by BERT?
     * [Mind Your POV: Convergence of Articles and Editors Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
 * Brainstorming - data augmentation?
     * *noisy* data augmentation (tricky)
