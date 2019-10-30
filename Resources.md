@@ -10,6 +10,7 @@
 ## Useful resources
 * [Computational Ethics for NLP](http://demo.clab.cs.cmu.edu/ethical_nlp/)
 * [Extended readings](https://docs.google.com/document/d/1vEX-D1naO-lAt99KtR3-2hThE5Tg6ZK1ojE32vAlsYI/edit#)
+* [Papers with code - Hate speech detection](https://paperswithcode.com/task/hate-speech-detection)
 
 ## Related tasks
 * [TRAC shared task - Aggression Identification](https://sites.google.com/view/trac1/shared-task)
