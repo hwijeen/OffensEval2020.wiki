@@ -45,3 +45,26 @@ Summarize papers **briefly** by their _goal, method, contributions, limitations_
     * mentioned in paper
     * not mentioned but discovered from actual implementation
     * valuable resource for brainstorming new ideas!
+
+# 10-30
+
+* Random forest - captures `OTHER` case well
+* Subtask B, C - Random forest + deep learning features + *idea using domain knowledge / external resources*
+* learn BERT interface!
+    * BERT tokenizer :( (<-> ELMo, but our prob is sentence classification, so let's just use BERT!)
+    * BERT is pretrained w/ google book corpus. discrepency w/ our data. Is there BERT / XLnet trained w/ noisy data?
+    * build pipeline w/o finetuning
+    * add finetuning
+* Preprocessing
+    * gather all possible methods and their effect on performance
+    * why would this be effective? 
+* Additional lexicon / resources
+    * What would they capture that's not captured by BERT?
+    * [Mind Your POV: Convergence of Articles and Editors Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
+* Brainstorming - data augmentation?
+    * *noisy* data augmentation (tricky)
+    * leverage unlabeled twitter data
+        * extract (obviously) offensive data using lexicons
+* Implementation
+    * importing different lexicons in a standardized way ... etc
+    * modularize preprocessing for easier ablation study
