@@ -1,8 +1,9 @@
-## Data augmentation
-- GPT-2 같은 걸로 offensive text generation 해보면?
+- To deal with limited and unbalanced data
+### Data augmentation
+- Text generation with powerful language models like GPT-2?
 - Backtranslation
-- VAE
-- 단어 빼기
+- with VAE as in [Yoo., 2018](https://arxiv.org/pdf/1809.02305.pdf)
+- Adding noise (e.g. masking a token) as in data augmentation in image domain
 
 ## Structure
 - The added structure should result in less data-hungry models. Should perform well when size of train data is limited.
