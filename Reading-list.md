@@ -26,3 +26,4 @@ enhanced deep learning offensive sentence classifier](https://arxiv.org/pdf/1904
 * [[Einstein] Mind Your POV: Convergence of Articles and Editors
 Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
 * [[Wang] That’s So Annoying!!!: A Lexical and Frame-Semantic Embedding Based Data Augmentation Approach to Automatic Categorization of Annoying Behaviors using #petpeeve Tweets](https://www.aclweb.org/anthology/D15-1306.pdf)
+* [[Michel] MTNT: A Testbed for Machine Translation of Noisy Text](https://www.aclweb.org/anthology/D18-1050.pdf)
