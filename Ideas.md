@@ -6,6 +6,9 @@
 - Adding noise (e.g. masking a token) as in data augmentation in image domain
 - Unannotated twitter data + labeling with external lexicons = synthetic data
 
+### External resources
+- Lexicons
+
 ## Random
 ### Structure
 - The added structure should result in less data-hungry models. Should perform well when size of train data is limited.
