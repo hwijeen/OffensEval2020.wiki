@@ -4,6 +4,7 @@
 - Backtranslation
 - with VAE as in [Yoo., 2018](https://arxiv.org/pdf/1809.02305.pdf)
 - Adding noise (e.g. masking a token) as in data augmentation in image domain
+- Unannotated twitter data + labeling with external lexicons = synthetic data
 
 ## Random
 ### Structure
