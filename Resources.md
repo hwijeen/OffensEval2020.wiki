@@ -3,7 +3,7 @@
 [Coda Lab]()
 
 ## Dataset
-
+![stats](https://i.imgur.com/Uor90qG.png)  
 [Predicting the Type and Target of Offensive Posts in Social Media (Zampieri et al., 2019)](https://www.aclweb.org/anthology/N19-1144/)
 
 ## Useful resources
