@@ -1,4 +1,4 @@
-# 10-22
+# 10/22
 ## Problems to tackle
 1. Imbalance
     - Use external data (Offensive or not classification)
@@ -26,7 +26,7 @@
 - Present our roadmap
 - Tips regarding three main concerns
 
-# 10-23
+# 10/23
 ## 1. Related Work
 Summarize papers **briefly** by their _goal, method, contributions, limitations_
 * [A Unified Deep Learning Architecture for Abuse Detection](https://arxiv.org/abs/1802.00385)
@@ -46,7 +46,7 @@ Summarize papers **briefly** by their _goal, method, contributions, limitations_
     * not mentioned but discovered from actual implementation
     * valuable resource for brainstorming new ideas!
 
-# 10-30
+# 10/30
 
 * Random forest - captures `OTHER` case well
 * Subtask B, C - Random forest + deep learning features + *idea using domain knowledge / external resources* might boost performance!
@@ -68,3 +68,15 @@ Summarize papers **briefly** by their _goal, method, contributions, limitations_
 * Implementation
     * importing different lexicons in a standardized way ... etc
     * modularize preprocessing for easier ablation study
+
+## TODO (~ 11/6)
+
+### Read
+* [Mind Your POV: Convergence of Articles and Editors Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
+
+### Hwijeen
+* torchtext
+* preprocessing methods
+
+### Jimin
+* BERT huggingface
