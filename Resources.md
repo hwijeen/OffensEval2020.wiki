@@ -63,9 +63,3 @@
     * Twitter embeddings from GloVe
 * Word2vec
 
-## Preprocessing 
-* [2019 The 5th Workshop on Noisy User-generated Text (W-NUT)](http://noisy-text.github.io/2019/)
-* Normalizing tokens, hashtags, URL, retweets, dates, elongated words, partially hidden words
-* Twitter specific tokenizer
-    * [Ark Tokenizer](http://www.cs.cmu.edu/~ark/TweetNLP/)
-    * [NLTK TweetTokenizer](https://www.nltk.org/api/nltk.tokenize.html)
