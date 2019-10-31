@@ -31,3 +31,10 @@ Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
 * [[Qian] Learning to Decipher Hate Symbols](https://arxiv.org/pdf/1904.02418.pdf)
 * [[Qian] Hierarchical CVAE for Fine-Grained Hate Speech Classification](https://arxiv.org/pdf/1804.04257.pdf)
 * [[ElSherief] Hate Lingo: A Target-based Linguistic Analysis of Hate Speech in Social Media](https://arxiv.org/pdf/1804.04257.pdf)
+
+## General sentiment classification
+* [[Ganin] Domain-Adversarial Training of Neural Networks](http://jmlr.org/papers/volume17/15-239/15-239.pdf)
+* [[Field] Entity-Centric Contextual Affective Analysis](https://www.aclweb.org/anthology/P19-1243.pdf)
+    * Ideas on using BERT embeddings for a word @ inference time
+* [[Socher] Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](https://nlp.stanford.edu/~socherr/EMNLP2013_RNTN.pdf)
+* [[Niculae] Linguistic Harbingers of Betrayal: A Case Study on an Online Strategy Game](https://www.aclweb.org/anthology/P15-1159.pdf)
