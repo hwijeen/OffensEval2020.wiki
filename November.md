@@ -17,7 +17,7 @@
     * Convert target variable from string to float
     * logging
     * Deal with test data(without label)
-    * Preprocessing function builder
+    * Preprocessing function builder using [functools.reduce](https://mathieularose.com/function-composition-in-python/)
 
 
 
