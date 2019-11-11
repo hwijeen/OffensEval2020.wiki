@@ -10,3 +10,13 @@
 * TODO
     * debug
     * integrate with data feeder from Hwijeen
+
+## Hwijeen
+* Building data loading pipeline
+* TODO
+    * Convert target variable from string to float
+    * logging
+    * Deal with test data(without label)
+
+
+
