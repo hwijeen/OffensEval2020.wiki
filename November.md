@@ -8,6 +8,9 @@
     * error message
         * `RuntimeError: cublas runtime error : library not initialized at /opt/conda/conda-bld/pytorch_1570910687230/work/aten/src/THC/THCGeneral.cpp:216`
 * TODO
+    * tutorial with toy dataset
+    * different ways to finetune
+    * difference with its variants
     * debug
     * integrate with data feeder from Hwijeen
 
