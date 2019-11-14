@@ -56,6 +56,7 @@
 ## Offensive word lists
 * [Offensive/Profane Word List](https://www.cs.cmu.edu/~biglou/resources/)
 * [Full List of Bad Words and Top Swear Words Banned by Google](https://www.freewebheaders.com/full-list-of-bad-words-banned-by-google/)
+* [List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words)
 
 ## Pre-trained word embeddings
 * FastText
