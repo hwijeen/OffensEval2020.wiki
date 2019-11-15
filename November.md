@@ -63,10 +63,12 @@
     1. Try evaluation w/o any training
     2. Try evaluation after 1 epoch
     3. Try for more epochs.
+* [**Universal Language Model Fine-tuning for Text Classification**](https://arxiv.org/pdf/1801.06146.pdf)
 
 ### `BertModel` and its variants
 
 1. `BertModel`
+
 * **Inputs**
     * input_ids : `torch.LongTensor` of shape `(batch_size, seq_length)`
     * inputs_embeds (*optional*) : `torch.FloatTensor` of shape `(batch_size, sequence_length, embedding_dim)` (if you don't want to use the pretrained embedding lookup matrix)
