@@ -56,11 +56,50 @@
 * Without BERT? (later)
 
 ## Using BERT (Jimin)
+### Finetuning
+* When BERT is finetuned, *all layers* are trained, for a *few* epochs
+* It is very easy to overfit if you fine-tune the whole model for a long time on a small amount of data.
+* Common practice
+    1. Try evaluation w/o any training
+    2. Try evaluation after 1 epoch
+    3. Try for more epochs.
+
+### `BertModel` and its variants
+
+1. `BertModel`
+* **Inputs**
+    * input_ids : `torch.LongTensor` of shape `(batch_size, seq_length)`
+    * inputs_embeds (*optional*) : `torch.FloatTensor` of shape `(batch_size, sequence_length, embedding_dim)` (if you don't want to use the pretrained embedding lookup matrix)
+* **Outputs**
+    * tuple of (last_hidden_state, pooler_output) *+ (hidden_states, attentions)*
+    * last_hidden_state : `(batch_size, sequence_length, hidden_size)`
+    * pooler_output : `(batch_size, hidden_size)`
+        * Last layer hidden-state of the first token of the sequence (classification token) further processed by a Linear layer and a Tanh activation function. 
+        * The Linear layer weights are trained from the next sentence prediction (classification) objective during Bert pretraining. 
+        * This output is usually not a good summary of the semantic content of the input, you’re **often better with averaging or pooling the sequence of hidden-states** for the whole input sequence.
+
+2. `BertForSequenceClassification`
+> Bert Model transformer with a sequence classification/regression head on top (a linear layer on top of the pooled output) e.g. for GLUE tasks.
+
+* `num_labels` can be specified when initialized
+
+* **Inputs**
+    * same as `BertModel`
+    * labels (*optional*) : `torch.LongTensor` of shape `(batch_size,)`
+        * Labels for computing sequence classification loss
+        * if 2 categories -> 0 / 1
+        * If `config.num_labels == 1` a regression loss is computed (Mean-Square loss)
+        * If `config.num_labels > 1` a classification loss is computed (Cross-Entropy).
+* **Outputs**
+    * loss (*optional*) : returned if `labels` is provided. `torch.FloatTensor` of shape `(1,)`
+    * logits : `torch.FloatTensor` of shape `(batch_size, config.num_labels)`
+
 
 ## TODO
 
 ### Jimin
 * make `model.py`
+* read ULMfit
 
 ### Hwijeen
 * make `trainer.py`
