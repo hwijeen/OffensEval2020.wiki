@@ -96,6 +96,15 @@
     * loss (*optional*) : returned if `labels` is provided. `torch.FloatTensor` of shape `(1,)`
     * logits : `torch.FloatTensor` of shape `(batch_size, config.num_labels)`
 
+### So what's *our* fine-tuning scheme?
+* *Option 1*
+    * use `BertModel`'s `last_hidden_state` -> **pooling** -> output layer
+    * pooling can be an additional linear layer / simple average
+    * random initialization on *pooling layer and output layer*
+* *Option 2*
+    * use `BertModel`'s `pooler_output` -> output layer
+    * random initialization on *output layer*
+    * using initial weights trained from next sentence prediction task
 
 ## TODO
 
