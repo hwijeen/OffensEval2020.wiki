@@ -127,6 +127,12 @@
 ## Handling emojis
 
 * 3626 emojis in our dataset (390 unique emojis)
+* Skewed distribution
+    * 160 emojis appear *once*
+    * 272 emojis appear less than 5 times
+    * * High-frequency emojis are usually more informative in terms of sentiment*
+        * e.g. top 6 emojis: 😂-546, 🇺🇸-378, 🤣-213, ❤︎-167, 😭-102, 😍-83
+
 * Considered `[UNK]` w/ BERT tokenizer
 * Possible options
     1. Remove
