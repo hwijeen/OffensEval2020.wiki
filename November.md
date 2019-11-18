@@ -180,3 +180,7 @@
 * Processing hashtags
 * OOV ratio is smaller than expected.
     * Handling emojis plays a big role.
+* Information from capitalized words
+    * As separate features? (possible in other models)
+    * Bert lowercases everything, but we can undo this by setting `do_lower_case=False` with `do_wordpiece_only=False`. 
+        * Different results expected w/o wordpiece tokenization
