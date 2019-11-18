@@ -119,3 +119,45 @@
 * dataloader + model + trainer -> run entire process!
 * EDA
     * which preprocessing methods should we use?
+
+----
+
+# 11/17
+
+## Handling emojis
+* 3626 emojis in our dataset (390 unique emojis)
+* Considered `[UNK]` w/ BERT tokenizer
+* Possible options
+    1. Remove
+    2. Demojize w/ `emoji` library (e.g. 👍-. `:thumbs_up:`? `thumbs up`?)
+        * `:face_with_tears_of_joy:`, `:rolling_on_the_floor_laughing:` -> what if we extract verbs / informative words using a sentiment lexicon?
+    3. Add emojis to BERT vocab
+
+## BertTokenizer
+
+* word-piece
+* always lower-cased
+* # tokens: 419684
+* # *unique* tokens: 13985
+* `[UNK]` (index `100`)
+    * 1854 / 419684
+    * 0.441%
+* most frequent tokens
+    * `[('@', 33437), ('user', 33417), ('.', 21485), ('the', 9130), ('is', 6553), ('to', 6339), ('you', 5492)]`
+    * **`@USER` holds a large portion of tokens!**
+* punctuation
+    * `[('.', 21485), ('#', 5399), ('!', 5099), ("'", 3873), ('?', 3016)]`
+
+## Before & after emoji preprocessing
+
+#### *Option 2. Demojize w/ `emoji` library*
+
+0. num emojis = 3626
+1. # of tokens: 419684 -> 445317
+2. # of unique tokens: 13985 -> 14060
+3. `[UNK]` ratio
+    * 1854 / 419684 -> 25 / 445317
+    * 0.441% -> 0.0056%
+4. Most frequent tokens
+    * `[('@', 33437), ('user', 33417), ('.', 21485), ('the', 9347), (':', 7813), ('_', 7594), ('is', 6558), ('to', 6339), ('you', 5506)]`
+    * notice that **(':', 7813), ('_', 7594)** is added
