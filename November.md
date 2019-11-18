@@ -171,9 +171,15 @@
 
 ## TODO?
 
-### Preprocessing emojis
-1. Demojize w/ emoji library and add high-frequency emojis to Bert vocab
-2. Use demojized text but remove following punctuations such as `:` or `_`
+### Emojis
+1. Demojize w/ emoji library
+2. High-frequency emojis -> add to Bert vocab
+3. Low-frequency emojis -> use demojized text
+
+### Hashtags
+1. High-frequency hashtags -> add to Bert vocab
+2. Low-frequency hashtags -> let it be 
+
 
 ### Other issues
 * Dealing `@USER` seems crucial since they sum up to 60k tokens
@@ -184,3 +190,4 @@
     * As separate features? (possible in other models)
     * Bert lowercases everything, but we can undo this by setting `do_lower_case=False` with `do_wordpiece_only=False`. 
         * Different results expected w/o wordpiece tokenization
+
