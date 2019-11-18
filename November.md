@@ -130,7 +130,7 @@
 * Skewed distribution
     * 160 emojis appear *once*
     * 272 emojis appear less than 5 times
-    * * High-frequency emojis are usually more informative in terms of sentiment*
+    * *High-frequency emojis are usually more informative in terms of sentiment*
         * e.g. top 6 emojis: 😂-546, 🇺🇸-378, 🤣-213, ❤︎-167, 😭-102, 😍-83
 
 * Considered `[UNK]` w/ BERT tokenizer
@@ -168,3 +168,15 @@
 4. Most frequent tokens
     * `[('@', 33437), ('user', 33417), ('.', 21485), ('the', 9347), (':', 7813), ('_', 7594), ('is', 6558), ('to', 6339), ('you', 5506)]`
     * notice that **(':', 7813), ('_', 7594)** is added
+
+## TODO?
+
+### Preprocessing emojis
+1. Demojize w/ emoji library and add high-frequency emojis to Bert vocab
+2. Use demojized text but remove following punctuations such as `:` or `_`
+
+### Other issues
+* Dealing `@USER` seems crucial since they sum up to 60k tokens
+* Processing hashtags
+* OOV ratio is smaller than expected.
+    * Handling emojis plays a big role.
