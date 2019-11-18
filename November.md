@@ -125,11 +125,12 @@
 # 11/17
 
 ## Handling emojis
+
 * 3626 emojis in our dataset (390 unique emojis)
 * Considered `[UNK]` w/ BERT tokenizer
 * Possible options
     1. Remove
-    2. Demojize w/ `emoji` library (e.g. 👍-. `:thumbs_up:`? `thumbs up`?)
+    2. Demojize w/ `emoji` library (e.g. 👍 -> `:thumbs_up:`? `thumbs up`?)
         * `:face_with_tears_of_joy:`, `:rolling_on_the_floor_laughing:` -> what if we extract verbs / informative words using a sentiment lexicon?
     3. Add emojis to BERT vocab
 
@@ -137,8 +138,8 @@
 
 * word-piece
 * always lower-cased
-* # tokens: 419684
-* # *unique* tokens: 13985
+* number of tokens: 419684
+* number of *unique* tokens: 13985
 * `[UNK]` (index `100`)
     * 1854 / 419684
     * 0.441%
@@ -150,11 +151,11 @@
 
 ## Before & after emoji preprocessing
 
-#### *Option 2. Demojize w/ `emoji` library*
+#### Option 2. Demojize w/ `emoji` library
 
 0. num emojis = 3626
-1. # of tokens: 419684 -> 445317
-2. # of unique tokens: 13985 -> 14060
+1. number of tokens: 419684 -> 445317
+2. number of unique tokens: 13985 -> 14060
 3. `[UNK]` ratio
     * 1854 / 419684 -> 25 / 445317
     * 0.441% -> 0.0056%
