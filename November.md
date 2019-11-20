@@ -189,5 +189,41 @@
 * Information from capitalized words
     * As separate features? (possible in other models)
     * Bert lowercases everything, but we can undo this by setting `do_lower_case=False` with `do_wordpiece_only=False`. 
-        * Different results expected w/o wordpiece tokenization
+        * Different results expected w/o word-piece tokenization
 
+# 11/20
+
+## Done
+1. Preprocessing
+    * Emoji
+    * Hashtags
+    * consecutive `@USER` limited to 3 occurrences
+2. Model
+    * BERT pipelining
+3. External resources
+
+## TODO
+1. Preprocessing
+    * Numbers
+        * how are numbers dealt in BERT vocab?
+    * **Removing stopwords**
+        * trained with complete sentence 
+        * fine-tuning with processed sentence?
+    * URL -> http
+2. Model
+    * BERT tokenizer
+        * `uncased?` -> loss of information (capitalized words) 
+        * other options
+    * Fine-tuning strategies
+        1. fine-tuning all layers
+        2. gradual unfreezing (ULM fit) - freeze ~last, freeze ~second to last, ...
+        3. retrain BERT LM w/ target text, then fine-tune to target task
+            * unlabeled twitter data
+    * **Tuning BERT to baseline performance**
+    * **How do we integrate linguistic features with BERT model?**
+        * [[Reinald Kim Amplayo] Rethinking Attribute Representation and Injection for Sentiment Classification](https://arxiv.org/pdf/1908.09590.pdf)
+    * **Which model should we choose among different pre-trained models? (Generalized LM)**
+        * BERT, ROBERTA, XLNet, ...
+    * Other ML models?
+3. External Resources
+    * List-up
