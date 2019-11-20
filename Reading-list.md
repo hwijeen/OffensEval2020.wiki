@@ -32,6 +32,10 @@ Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
 * [[Qian] Hierarchical CVAE for Fine-Grained Hate Speech Classification](https://arxiv.org/pdf/1804.04257.pdf)
 * [[ElSherief] Hate Lingo: A Target-based Linguistic Analysis of Hate Speech in Social Media](https://arxiv.org/pdf/1804.04257.pdf)
 
+## Generalized language models
+* [[Howard] Universal Language Model Fine-tuning for Text Classification]()
+
+
 ## General sentiment classification
 * [[Ganin] Domain-Adversarial Training of Neural Networks](http://jmlr.org/papers/volume17/15-239/15-239.pdf)
 * [[Field] Entity-Centric Contextual Affective Analysis](https://www.aclweb.org/anthology/P19-1243.pdf)
