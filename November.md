@@ -231,4 +231,22 @@
 
 ## Meeting notes
 * Keep in mind that Bert parameters are trained on the Book Corpus, which is inconsistent with twitter data. Some patterns would've never been observed before (e.g. `......`, `UNACCEPTABLE!!!`).
-* Capitalization -> add `<allcap>`, `<hascap>` tokens to vocab, and attach them before the corresponding tokens
+1. Preprocessing
+    * Capitalization
+        * add `<allcap>`, `<hascap>` tokens to vocab, and attach them before the corresponding tokens
+    * Punctuation
+        * limit to three consecutive occurrences
+2. Training
+    * Train with 1 batch -> see if it overfits.
+        * If this doesn't work, check data-loading process if labels and data are well-matched.
+    * Try tuning hyperparameters such as lr
+    * Turn off max grad norm (1.0 too extreme)
+    * Make evaluation functions (accuracy, f1)
+    * Try gradually unfreezing each layer
+        * finding the most effective layer for our task. lower layers of BERT - syntactic, upper layers - semantic, discourse-related.
+    * Try ROBERTA
+        * figure out trained dataset
+    * **Error analysis pipelining**
+        * print errors. input / output
+        * acc, micro f1
+        * correct why correct, wrong why wrong?
