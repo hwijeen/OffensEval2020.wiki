@@ -225,5 +225,6 @@
     * **Which model should we choose among different pre-trained models? (Generalized LM)**
         * BERT, ROBERTA, XLNet, ...
     * Other ML models?
+    * BERT debug / RNN baseline / ULMFiT training strategy
 3. External Resources
     * List-up
