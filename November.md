@@ -228,3 +228,7 @@
     * BERT debug / RNN baseline / ULMFiT training strategy
 3. External Resources
     * List-up
+
+## Meeting notes
+* Keep in mind that Bert parameters are trained on the Book Corpus, which is inconsistent with twitter data. Some patterns would've never been observed before (e.g. `......`, `UNACCEPTABLE!!!`).
+* Capitalization -> add `<allcap>`, `<hascap>` tokens to vocab, and attach them before the corresponding tokens
