@@ -219,6 +219,7 @@
         2. gradual unfreezing (ULM fit) - freeze ~last, freeze ~second to last, ...
         3. retrain BERT LM w/ target text, then fine-tune to target task
             * unlabeled twitter data
+            * [Kaggle - Sentiment140 dataset with 1.6 million tweets](https://www.kaggle.com/kazanova/sentiment140)
     * **Tuning BERT to baseline performance**
     * **How do we integrate linguistic features with BERT model?**
         * [[Reinald Kim Amplayo] Rethinking Attribute Representation and Injection for Sentiment Classification](https://arxiv.org/pdf/1908.09590.pdf)
