@@ -240,6 +240,7 @@
 2. Training
     * Train with 1 batch -> see if it overfits.
         * If this doesn't work, check data-loading process if labels and data are well-matched.
+        * [Good reference for debugging](https://towardsdatascience.com/checklist-for-debugging-neural-networks-d8b2a9434f21)
     * Try tuning hyperparameters such as lr
     * Turn off max grad norm (1.0 too extreme)
     * Make evaluation functions (accuracy, f1)
