@@ -268,6 +268,12 @@
         * F1 score - 75%
     3. Adding ROBERTA
         * Not working as expected. 🤔 Try debugging.
+3. Etc
+* ROBERTA dataset
+    * BookCorpus + English Wikipedia (original data used to train BERT) - 16GB
+    * CC-News (English portion of CommonCrawl News dataset) - 76GB
+    * OpenWebText (reddit) - 38GB
+    * Stories (subset of CommonCrawl, story-like style) - 31GB
 
 ## TODO
 1. Preprocessing
