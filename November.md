@@ -262,7 +262,7 @@
         * !?. limited to three consecutive occurrences
 2. Model
     1. Debugging BERT classifier
-        * `<CLS>` and `<SEP>` token was omitted (cf. <s> ... </s> in ROBERTA; from `._cls_token`, `_sep_token`)
+        * `<CLS>` and `<SEP>` token was omitted (cf. `<s>` ... `</s>` in ROBERTA; from `._cls_token`, `_sep_token`)
         * attention mask
     2. Training BERT
         * F1 score - 75%
