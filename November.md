@@ -267,7 +267,7 @@
     2. Training BERT
         * F1 score - 75%
     3. Adding ROBERTA
-        * Not working as expected 🤔
+        * Not working as expected 🤔 try debugging.
 
 ## TODO
 1. Preprocessing
