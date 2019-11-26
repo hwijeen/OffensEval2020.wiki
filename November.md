@@ -278,10 +278,23 @@
 ## TODO
 1. Preprocessing
     * **Ablation study!**
+    * <has_cap> <all_cap> ratio for each pred-gold combination
+    * limit <has_cap> <all_cap> for hashtags
 2. Model
     * ROBERTA
         1. Read paper
         2. Debugging
         3. Hyperparameter tuning
+    * Avg pooling + max pooling
 
 ## Meeting notes
+* Data augmentation
+    * twitter sexism, racism data
+    * hate speech detection dataset
+* Experiment w/ increasing data size 
+    * gain keeps increasing -> gather more data
+    * saturated -> try something else
+* Adding linguistic features
+    * distinctive style in offensive language
+    * ensemble?
+    * how to combine features from different sources (BERT + features)
