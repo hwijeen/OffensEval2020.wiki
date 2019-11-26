@@ -267,11 +267,14 @@
     2. Training BERT
         * F1 score - 75%
     3. Adding ROBERTA
-        * Not working as expected 🤔 try debugging.
+        * Not working as expected. 🤔 Try debugging.
 
 ## TODO
 1. Preprocessing
 2. Model
-    * Tuning ROBERTA
+    * ROBERTA
+        1. Read paper
+        2. Debugging
+        3. Hyperparameter tuning
 
 ## Meeting notes
