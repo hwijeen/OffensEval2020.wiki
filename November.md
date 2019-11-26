@@ -193,7 +193,7 @@
 
 # 11/20
 
-## Done
+## DONE
 1. Preprocessing
     * Emoji
     * Hashtags
@@ -252,3 +252,18 @@
         * print errors. input / output
         * acc, micro f1
         * correct why correct, wrong why wrong?
+
+# 11/26
+## DONE
+1. Preprocessing
+    * Capitalization
+        * add `<all_cap>`, `<has_cap>`
+    * Punctuation 
+        * !?. limited to three consecutive occurrences
+2. Model
+    1. Debugging BERT classifier
+        * `<CLS>` and `<SEP>` token was omitted (cf. <s> ... </s> in ROBERTA; from `._cls_token`, `_sep_token`)
+        * attention mask
+    2. Training BERT
+        * F1 score - 75%
+    3. Adding ROBERTA
