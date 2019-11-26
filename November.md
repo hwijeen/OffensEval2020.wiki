@@ -203,24 +203,24 @@
 3. External resources
 
 ## TODO
-1. Preprocessing
-    * Numbers
+1. ~Preprocessing~
+    * ~Numbers~ -> left in original form
         * how are numbers dealt in BERT vocab?
-    * **Removing stopwords**
+    * ~**Removing stopwords**~ -> NOT APPLIED
         * trained with complete sentence 
         * fine-tuning with processed sentence?
-    * URL -> http
-2. Model
+    * ~URL -> http~ -> APPLIED
+2. ~Model~
     * BERT tokenizer
-        * `uncased?` -> loss of information (capitalized words) 
+        * ~`uncased?` -> loss of information (capitalized words)~
         * other options
     * Fine-tuning strategies
-        1. fine-tuning all layers
+        1. ~fine-tuning all layers~ -> APPLIED
         2. gradual unfreezing (ULM fit) - freeze ~last, freeze ~second to last, ...
         3. retrain BERT LM w/ target text, then fine-tune to target task
             * unlabeled twitter data
             * [Kaggle - Sentiment140 dataset with 1.6 million tweets](https://www.kaggle.com/kazanova/sentiment140)
-    * **Tuning BERT to baseline performance**
+    * ~**Tuning BERT to baseline performance**~
     * **How do we integrate linguistic features with BERT model?**
         * [[Reinald Kim Amplayo] Rethinking Attribute Representation and Injection for Sentiment Classification](https://arxiv.org/pdf/1908.09590.pdf)
     * **Which model should we choose among different pre-trained models? (Generalized LM)**
@@ -232,22 +232,22 @@
 
 ## Meeting notes
 * Keep in mind that Bert parameters are trained on the Book Corpus, which is inconsistent with twitter data. Some patterns would've never been observed before (e.g. `......`, `UNACCEPTABLE!!!`).
-1. Preprocessing
+1. ~Preprocessing~
     * Capitalization
         * add `<allcap>`, `<hascap>` tokens to vocab, and attach them before the corresponding tokens
     * Punctuation
         * limit to three consecutive occurrences
 2. Training
-    * Train with 1 batch -> see if it overfits.
+    * ~Train with 1 batch -> see if it overfits.~
         * If this doesn't work, check data-loading process if labels and data are well-matched.
         * [Good reference for debugging](https://towardsdatascience.com/checklist-for-debugging-neural-networks-d8b2a9434f21)
     * Try tuning hyperparameters such as lr
-    * Turn off max grad norm (1.0 too extreme)
-    * Make evaluation functions (accuracy, f1)
+    * ~Turn off max grad norm (1.0 too extreme)~ -> APPLIED
+    * ~Make evaluation functions (accuracy, f1)~
     * Try gradually unfreezing each layer
         * finding the most effective layer for our task. lower layers of BERT - syntactic, upper layers - semantic, discourse-related.
     * Try ROBERTA
-        * figure out trained dataset
+        * ~figure out trained dataset~
     * **Error analysis pipelining**
         * print errors. input / output
         * acc, micro f1
@@ -267,3 +267,11 @@
     2. Training BERT
         * F1 score - 75%
     3. Adding ROBERTA
+        * Not working as expected 🤔
+
+## TODO
+1. Preprocessing
+2. Model
+    * Tuning ROBERTA
+
+## Meeting notes
