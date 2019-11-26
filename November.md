@@ -298,3 +298,4 @@
     * distinctive style in offensive language
     * ensemble?
     * how to combine features from different sources (BERT + features)
+    * ways to utilize lexicon?
