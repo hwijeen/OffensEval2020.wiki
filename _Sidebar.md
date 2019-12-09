@@ -7,6 +7,7 @@
 ### Meetings
 - [October](https://github.com/hwijeen/OffensEval2020/wiki/October)
 - [November](https://github.com/hwijeen/OffensEval2020/wiki/November)
+- [December](https://github.com/hwijeen/OffensEval2020/wiki/December)
 
 ### Related work
 - [📚Reading list](https://github.com/hwijeen/OffensEval2020/wiki/Reading-list)
