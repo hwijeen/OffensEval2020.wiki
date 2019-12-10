@@ -50,6 +50,10 @@
 * Vulgar tweets([Expressively vulgar: The socio-dynamics of vulgarity and its effects on sentiment analysis in social media](https://www.aclweb.org/anthology/C18-1248/))
 * Attacking, aggressive, toxic and neutral comments from Wikipedia Talk Pages([Ex Machina: Personal Attacks Seen at Scale](https://arxiv.org/pdf/1610.08914.pdf))
 
+## General tweets dataset
+* [A awesome-list](https://github.com/shaypal5/awesome-twitter-data)
+* [Another list](https://www.researchgate.net/post/Where_can_I_find_a_large_dataset_of_tweets)
+
 ## Sentiment lexicons / sentiment analysis model
 * [SocialSent: Domain-Specific Sentiment Lexicons for Computational Social Science](https://nlp.stanford.edu/projects/socialsent/)
 * [Kaggle - Sentiment Lexicons for 81 Languages](https://www.kaggle.com/rtatman/sentiment-lexicons-for-81-languages)
