@@ -43,5 +43,5 @@ Towards Wikipedia’s Neutrality Norm](https://arxiv.org/pdf/1809.06951.pdf)
 * [[Socher] Recursive Deep Models for Semantic Compositionality Over a Sentiment Treebank](https://nlp.stanford.edu/~socherr/EMNLP2013_RNTN.pdf)
 * [[Niculae] Linguistic Harbingers of Betrayal: A Case Study on an Online Strategy Game](https://www.aclweb.org/anthology/P15-1159.pdf)
 * [[Howard] Universal Language Model Fine-tuning for Text Classification](https://arxiv.org/abs/1801.06146)
-* [[Amplayo]Rethinking Attribute Representation and Injection
-for Sentiment Classification(https://www.aclweb.org/anthology/D19-1562.pdf)]
+* [[Amplayo] Rethinking Attribute Representation and Injection
+for Sentiment Classification](https://www.aclweb.org/anthology/D19-1562.pdf)
