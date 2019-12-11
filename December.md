@@ -17,7 +17,17 @@
 
 # 12/10
 ## DONE
+### Error Analysis
+#### Observations
+1. The appearance of a *certain word* tends to determine the final decision.
+    * e.g. one offensive word -> OFF, no offensive word -> NOT
+    * How can we prevent the model from relying on these words and enforce it to attend to larger context?
+    * -> *Let's try masking the offensive words.*
+2. `<has_cap>`, `<all_cap>` seems to wash out important information in sentences when they appear to frequently.
+    * -> *Compare*
 1. Ablation study
+    * Preprocessing
+    * Size
 2. Finetune BERT language model w/ twitter corpus
 3. Add dataset for task A
 
