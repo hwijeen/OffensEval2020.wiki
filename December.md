@@ -17,6 +17,9 @@
 
 # 12/10
 ## DONE
+1. Ablation study
+2. Finetune BERT language model w/ twitter corpus
+3. Add dataset for task A
 
 ## TODO
 * confirm registration
