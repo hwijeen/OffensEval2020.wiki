@@ -54,3 +54,4 @@
 
 ### Etc
 * Is there a better way to combine word embeddings instead of a simple average?
+* Results of BERT quite unstable 🙁 -> use cross-validation at final model selection
