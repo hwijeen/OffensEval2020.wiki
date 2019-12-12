@@ -25,11 +25,29 @@
     * -> *Let's try masking the offensive words.*
 2. `<has_cap>`, `<all_cap>` seems to wash out important information in sentences when they appear to frequently.
     * -> *Compare*
-1. Ablation study
-    * Preprocessing
-    * Size
+### Ablation study
+1. Preprocessing
+2. Size
 2. Finetune BERT language model w/ twitter corpus
 3. Add dataset for task A
 
 ## TODO
-* confirm registration
+* ~~confirm registration~~
+
+### Model
+1. Switch model
+    1. XLM
+    2. BERT big
+    3. ROBERTA
+2. Try using BERT's other layers
+3. LM finetuning w/ twitter data
+4. If 3. works well -> Train BERT / XLM *from scratch* using twitter + reddit corpus (OpenWebText)
+
+### Preprocessing
+* Masking out offensive words
+    * Only @ training time
+    * How do the errors change? FP / FN rate?
+    * Changing mask ratio from beginning to end of training
+
+### Linguistic & Lexical cues
+* How should we leverage these features wisely in addition to contextual embeddings?
