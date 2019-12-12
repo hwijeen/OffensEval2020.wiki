@@ -51,3 +51,6 @@
 
 ### Linguistic & Lexical cues
 * How should we leverage these features wisely in addition to contextual embeddings?
+
+### Etc
+* Is there a better way to combine word embeddings instead of a simple average?
